@@ -55,3 +55,9 @@ A lightweight Chrome extension that lets you right-click a **YouTube URL** and q
 ## 📄 License
 
 [MIT](./LICENSE) © 2025 Pietro Impagliazzo
+
+<div align="center">
+<a href="https://pietro.works"><img src="assets/pietro.webp" width="80" height="80" alt="Pietro Impagliazzo"></a>
+<br><br>
+<sub>Made by <a href="https://pietro.works">Pietro Impagliazzo</a></sub>
+</div>
